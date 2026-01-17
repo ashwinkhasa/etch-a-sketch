@@ -1,0 +1,66 @@
+@import url("https://fonts.googleapis.com/css2?family=Barrio&display=swap");
+* {
+    box-sizing: border-box;
+    font-family: "Barrio", system-ui;
+
+    margin: 0;
+    padding: 0;
+}
+h1 {
+    color: rebeccapurple;
+    font-size: 3rem;
+}
+
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    /* justify-content: center; */
+    align-items: center;
+
+    gap: 1rem;
+}
+
+label,
+.grid-input,
+input[type="number"] {
+    font-size: 2rem;
+    /* border: 1px solid black ; */
+    display: flex;
+    gap: 1rem;
+    /* align-self: center; */
+    /* text-align: left; */
+}
+.radio-btns {
+    display: flex;
+    /* border: 1px solid red; */
+    gap: 2rem;
+}
+input[type="text"] {
+    font-size: 2rem;
+    padding: 0.5rem;
+}
+.grid-container {
+    height: 400px;
+    width: 400px;
+    border: 1px solid black;
+}
+
+.grid-boxes-container {
+    /* border: 1px solid black; */
+    display: flex;
+    flex-grow: 1;
+    flex-shrink: 0;
+}
+
+.grid-boxes {
+    flex: 1;
+    border: 1px solid black;
+    aspect-ratio: 1/1;
+    /* transition: all 0.5s linear; */
+    /* opacity: 0; */
+}
+
+.reset-btn {
+    padding: 0.5rem;
+}
